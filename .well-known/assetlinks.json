@@ -83,5 +83,17 @@
         "9A:41:6B:54:C0:5A:A8:44:48:BC:08:93:4C:E2:1A:7E:F0:06:12:47:3D:C3:A8:4D:59:61:D6:F3:36:40:CB:00"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.tranainthomas25_spec.scoutlab",
+      "sha256_cert_fingerprints": [
+        "78:13:F6:24:30:7C:3B:79:1C:47:15:2A:AF:B1:2F:36:11:F3:55:D3:CA:8A:12:B3:8E:A0:89:BC:69:B4:B8:6E"
+      ]
+    }
   }
 ]
