@@ -83,5 +83,17 @@
         "9A:41:6B:54:C0:5A:A8:44:48:BC:08:93:4C:E2:1A:7E:F0:06:12:47:3D:C3:A8:4D:59:61:D6:F3:36:40:CB:00"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.tranainthomas25_spec.penaltygames",
+      "sha256_cert_fingerprints": [
+        "6E:9D:63:8C:A7:EC:B0:F7:DF:22:37:72:9A:7D:91:7E:81:19:2A:7D:CA:75:FD:0E:04:FB:69:61:9F:2F:80:C1"
+      ]
+    }
   }
 ]
