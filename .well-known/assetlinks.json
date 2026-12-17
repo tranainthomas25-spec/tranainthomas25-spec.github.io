@@ -95,5 +95,17 @@
         "6E:9D:63:8C:A7:EC:B0:F7:DF:22:37:72:9A:7D:91:7E:81:19:2A:7D:CA:75:FD:0E:04:FB:69:61:9F:2F:80:C1"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.tranainthomas25_spec.hoopradar",
+      "sha256_cert_fingerprints": [
+        "F9:28:8F:A1:57:B1:7B:8E:87:9B:9B:9A:8D:BE:45:40:A6:83:82:3E:3C:0A:C4:BB:29:1E:8B:65:F7:8C:A3:E4"
+      ]
+    }
   }
 ]
