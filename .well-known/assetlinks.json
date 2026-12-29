@@ -119,5 +119,17 @@
         "0A:7F:5B:C0:57:4C:0A:F4:5A:56:8F:5C:52:08:9E:EC:FA:CD:A4:72:C3:70:70:7A:1D:85:0A:7A:53:BA:27:73"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.tranainthomas25_spec.statexpert",
+      "sha256_cert_fingerprints": [
+        "B0:0A:E9:60:90:5A:B9:24:98:E1:75:91:D6:B8:1D:4B:BE:F1:14:EC:31:46:AA:F3:20:75:4F:23:24:26:54:5E"
+      ]
+    }
   }
 ]
